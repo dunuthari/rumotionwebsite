@@ -54,7 +54,7 @@
 .hero .lead { max-width: 520px; margin: 28px auto 0; }
 .hero .ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 36px; }
 /* ---------- product panel (the real After Effects panel, shown in an iframe) ---------- */
-.hero-stage { position: relative; margin: 64px auto 0; width: min(100%, 460px); height: clamp(430px, 62vw, 620px); overflow: hidden; -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent); text-align: left; }
+.hero-stage { position: relative; margin: 64px auto 0; width: min(100%, 640px); height: clamp(430px, 62vw, 640px); overflow: hidden; -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent); text-align: left; }
 .hero-stage::before { content: ""; position: absolute; left: 50%; top: 18%; width: 150%; aspect-ratio: 1; transform: translateX(-50%); background: radial-gradient(closest-side, rgba(220,250,55,.16), transparent 70%); pointer-events: none; }
 .pn-win { position: relative; height: 100%; display: flex; flex-direction: column; background: var(--ink-2); border: 1px solid var(--ink-line); border-bottom: 0; border-radius: 14px 14px 0 0; overflow: hidden; box-shadow: 0 40px 90px -30px rgba(0,0,0,.8); }
 .pn-win-bar { flex: none; display: flex; align-items: center; height: 34px; padding: 0 14px; background: #151618; border-bottom: 1px solid var(--ink-line); font: 500 12px var(--f-body); color: var(--t-dark-m); }
